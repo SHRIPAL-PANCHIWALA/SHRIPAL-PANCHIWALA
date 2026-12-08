@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @SHRIPAL-PANCHIWALA
-- 👀 I’m interested in ...DATA SCIENCE
+- 👀 I’m interested in ...PRODUCT DESIGNER
 - 🌱 I’m currently learning ...MANY PROGRAMS
 - 💞️ I’m looking to collaborate on ...YOUTUBE
 - 📫 How to reach me ...#INSTA :- shri_m.p
